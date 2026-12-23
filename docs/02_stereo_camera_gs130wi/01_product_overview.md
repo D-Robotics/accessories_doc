@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # 2.1 产品简介
 
-RDK™ Stereo Camera GS130WI 是一款基于 MIPI 接口的双目深度相机，搭载双颗 SC132GS 全局快门图像传感器与 ICM-42688-P 六轴 IMU，支持双目同步曝光及外部触发。相机基线 70mm，单路分辨率 1080×1280，最高输出帧率 120fps，具备高动态范围（HDR）、高信噪比（40 dB）与 850/940 nm 近红外增强能力，适用于机器人视觉、机器视觉检测及运动姿态感知等应用场景。
+RDK™ Stereo Camera GS130WI 是一款基于 MIPI 接口的双目深度相机，搭载双颗 SC132GS 全局快门图像传感器与 ICM-42688-P 六轴 IMU，支持双目同步曝光及外部触发。相机基线 70mm，单路分辨率 1080×1280，最高输出帧率 120 fps，具备高动态范围（HDR）、高信噪比（40 dB）与 850/940 nm 近红外增强能力，适用于机器人视觉、机器视觉检测及运动姿态感知等应用场景。
 
 ![GS130WI 产品示意图](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/accessories/02_stereo_camera_gs130wi/zh/gs130wi_product_overview.png)
 
