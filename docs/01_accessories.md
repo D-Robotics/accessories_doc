@@ -5,7 +5,7 @@ slug: /accessories
 
 # RDK 配件文档
 
-RDK 配件文档汇总 D-Robotics RDK 开发者套件配套硬件模组的使用说明，帮助开发者快速完成选型、安装、点亮与二次开发。当前已收录双目摄像头模组（GS130W / GS130WI）与 IMU 模组等配件，后续将持续补充相机拓展板等更多配件内容。
+RDK 配件文档汇总 D-Robotics RDK 开发者套件配套硬件模组的使用说明，帮助开发者快速完成选型、安装、点亮与二次开发。当前已收录双目摄像头模组（GS130W / GS130WI）与 IMU 模组等配件，后续将持续补充相机扩展板等更多配件内容。
 
 ## 文档结构
 
@@ -29,10 +29,10 @@ RDK 配件文档汇总 D-Robotics RDK 开发者套件配套硬件模组的使用
 | [RDK IMU Module](./03_imu_module/01_product_overview.md) | RDK X5、RDK X5 Module、RDK S100、RDK S100P、RDK S600 | <span className="doc-status-badge doc-status-badge--available">可用</span> |
 | [RDK Stereo Camera GS130W](./01_stereo_camera_gs130w/01_product_overview.md) | RDK X5、RDK X5 Module、RDK S100、RDK S100P、RDK S600 | <span className="doc-status-badge doc-status-badge--available">可用</span> |
 | [RDK Stereo Camera GS130WI](./02_stereo_camera_gs130wi/01_product_overview.md) | RDK X5、RDK X5 Module、RDK S100、RDK S100P、RDK S600 | <span className="doc-status-badge doc-status-badge--available">可用</span> |
-| RDK S100 相机拓展板 | RDK S100、RDK S100P | <span className="doc-status-badge doc-status-badge--unavailable">暂无</span> |
-| RDK S100 MCU 相机拓展板 | RDK S100、RDK S100P | <span className="doc-status-badge doc-status-badge--unavailable">暂无</span> |
-| RDK S600 相机拓展板 | RDK S600 | <span className="doc-status-badge doc-status-badge--unavailable">暂无</span> |
-| RDK S600 MCU 相机拓展板 | RDK S600 | <span className="doc-status-badge doc-status-badge--unavailable">暂无</span> |
+| RDK S100 相机扩展板 | RDK S100、RDK S100P | <span className="doc-status-badge doc-status-badge--unavailable">暂无</span> |
+| RDK S100 MCU 接口扩展板 | RDK S100、RDK S100P | <span className="doc-status-badge doc-status-badge--unavailable">暂无</span> |
+| RDK S600 相机扩展板 | RDK S600 | <span className="doc-status-badge doc-status-badge--unavailable">暂无</span> |
+| RDK S600 MCU 接口扩展板 | RDK S600 | <span className="doc-status-badge doc-status-badge--unavailable">暂无</span> |
 
 ## 配件简介
 

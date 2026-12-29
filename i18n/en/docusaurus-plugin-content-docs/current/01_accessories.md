@@ -30,9 +30,9 @@ The table below lists the current status of accessory documentation. **Available
 | [RDK Stereo Camera GS130W](./01_stereo_camera_gs130w/01_product_overview.md) | RDK X5, RDK X5 Module, RDK S100, RDK S100P, RDK S600 | <span className="doc-status-badge doc-status-badge--available">Available</span> |
 | [RDK Stereo Camera GS130WI](./02_stereo_camera_gs130wi/01_product_overview.md) | RDK X5, RDK X5 Module, RDK S100, RDK S100P, RDK S600 | <span className="doc-status-badge doc-status-badge--available">Available</span> |
 | RDK S100 Camera Expansion Board | RDK S100, RDK S100P | <span className="doc-status-badge doc-status-badge--unavailable">Not yet available</span> |
-| RDK S100 MCU Camera Expansion Board | RDK S100, RDK S100P | <span className="doc-status-badge doc-status-badge--unavailable">Not yet available</span> |
+| RDK S100 MCU Interface Expansion Board | RDK S100, RDK S100P | <span className="doc-status-badge doc-status-badge--unavailable">Not yet available</span> |
 | RDK S600 Camera Expansion Board | RDK S600 | <span className="doc-status-badge doc-status-badge--unavailable">Not yet available</span> |
-| RDK S600 MCU Camera Expansion Board | RDK S600 | <span className="doc-status-badge doc-status-badge--unavailable">Not yet available</span> |
+| RDK S600 MCU Interface Expansion Board | RDK S600 | <span className="doc-status-badge doc-status-badge--unavailable">Not yet available</span> |
 
 ## Accessory Overview
 
